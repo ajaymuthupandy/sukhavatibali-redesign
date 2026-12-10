@@ -45,3 +45,6 @@ audit/
 *.log
 screenshots/
 assets-original/
+
+.vercel
+.env*
