@@ -1,0 +1,18 @@
+{
+  "site": "sukhavatibali",
+  "originalUrl": "https://sukhavatibali.com",
+  "originalDomain": "sukhavatibali.com",
+  "siteType": "single-page",
+  "industry": "retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Josefin Sans", "allowed": ["Josefin Sans"], "maxFamilies": 1 },
+  "colours": { "brand": ["#525448", "#F3EEE7"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#34 Liquid UI", "supporting": ["#12 Organic Modernism", "#16 3D / Spatial UI"], "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"], "interaction": ["#72 Scroll-Triggered Animation Design", "3D image flip cards", "#78 Liquid Distortion Effects"] },
+  "notes": ["User asked for 3D, image flip animations and liquid transitions (2026-12-10)."]
+}
